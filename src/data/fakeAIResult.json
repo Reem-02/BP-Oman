@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "decision": "Drill",
+    "status": "Stable",
+    "confidence": 87
+  },
+  "metrics": {
+    "rop": [12, 18, 25, 30, 28, 35, 40],
+    "mse": [220, 200, 180, 160, 150, 140, 130],
+    "depth": [1000, 1200, 1400, 1600, 1800, 2000, 2200]
+  },
+  "distribution": {
+    "formations": [
+      { "name": "Sandstone", "value": 40 },
+      { "name": "Limestone", "value": 30 },
+      { "name": "Shale", "value": 20 },
+      { "name": "Dolomite", "value": 10 }
+    ]
+  }
+}
